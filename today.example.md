@@ -1,0 +1,3 @@
+- [ ] Put one real note in the notes folder
+- [ ] Ask Vesper about it
+- [ ] Change this list to your own

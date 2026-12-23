@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+today.md
+notes/*
+!notes/welcome.md

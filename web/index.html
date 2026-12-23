@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vesper</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"></head><body>
+<header><b>Vesper</b><nav id="nav"><button data-s="today">Today</button><button data-s="agents">Agents</button><button data-s="memory">Memory</button></nav></header>
+<main>
+<section id="today"><h1 id="head">Good to see you.</h1><p class="sub" id="sub"></p><ul id="tasks" class="card"></ul></section>
+<section id="agents" hidden><h1>Who answers.</h1><p class="sub">These use the plans you already pay for, on this computer.</p><div id="agentList" class="grid"></div></section>
+<section id="memory" hidden><h1 id="memHead">What she knows.</h1><p class="sub">Markdown files in your notes folder. Vesper reads the closest ones before she answers.</p><ul id="recent" class="card"></ul></section>
+<article id="answer" class="card" hidden aria-live="polite"><p id="answerText"></p><small id="answerNotes"></small></article>
+</main>
+<form id="ask"><select id="who" aria-label="Assistant"></select><input id="q" autocomplete="off" placeholder="Ask Vesper" aria-label="Ask Vesper"><button>Ask</button></form>
+<script src="/app.js"></script></body></html>
